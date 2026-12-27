@@ -1,0 +1,22 @@
+# Python virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*.spec
+
+# Local build output and release archives
+build/
+dist/
+release/
+.tmp*/
+
+# Local config, private notes and temporary test artifacts
+NanoPerf.json
+prompt.txt
+.test_*/
+.smoke_*/
+.bench_*/
+.visual_*/
+.package_*/
+.repo_screenshot_cfg/
+*.log
